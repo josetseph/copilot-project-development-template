@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {
+        "type": "command",
+        "command": "echo '{\"systemMessage\": \"IMPORTANT: Context is about to be compacted. Before proceeding, verify that all changes made in this session have been: (1) documented in .context/ using the context-updater agent, and (2) reflected in human-facing docs using the docs-updater agent. If either is missing, invoke the respective agent now before this context is lost.\"}'",
+        "timeout": 5
+      }
+    ]
+  }
+}
